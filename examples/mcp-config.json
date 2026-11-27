@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apex": {
+      "url": "https://apexfaucet.xyz/api/mcp",
+      "headers": {
+        "Authorization": "Bearer apx_YOUR_KEY"
+      }
+    },
+    "apex-web": {
+      "url": "https://apexfaucet.xyz/api/mcp/web",
+      "headers": {
+        "Authorization": "Bearer apx_YOUR_KEY"
+      }
+    }
+  }
+}
