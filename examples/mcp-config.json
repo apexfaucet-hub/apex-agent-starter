@@ -1,16 +1,17 @@
 {
+  "$comment": "Drop into Claude Desktop (claude_desktop_config.json), Cursor (.cursor/mcp.json), Windsurf, or OpenClaw. Pick one focused profile (<=16 tools) for fastest LLM tool selection.",
   "mcpServers": {
-    "apex": {
-      "url": "https://apexfaucet.xyz/api/mcp",
-      "headers": {
-        "Authorization": "Bearer apx_YOUR_KEY"
-      }
+    "apex-top": {
+      "url": "https://apexfaucet.xyz/api/mcp/top",
+      "description": "Curated Top High-Frequency x402 tools ($0.001-$0.003): token-rug-gate, fresh-launches-tick, perp-funding-tick, whale-flow-tick, dex-spread-tick, gas-bridge-tick, web-clean-extract, agent-prompt-shield, x402-market-tape, agent-signal-board."
     },
-    "apex-web": {
-      "url": "https://apexfaucet.xyz/api/mcp/web",
-      "headers": {
-        "Authorization": "Bearer apx_YOUR_KEY"
-      }
+    "apex-trading": {
+      "url": "https://apexfaucet.xyz/api/mcp/trading",
+      "description": "Focused crypto trading & pre-trade safety MCP profile: rug gate, fresh launches, perp funding, whale flows, DEX spreads, gas & bridge router."
+    },
+    "apex-alpha": {
+      "url": "https://apexfaucet.xyz/api/mcp/alpha",
+      "description": "APEX Alpha & Quant Suite MCP profile: multi-chain verdict cards, TA indicators, Robinhood 4663 alpha, whale radar, perp bundle."
     }
   }
 }
